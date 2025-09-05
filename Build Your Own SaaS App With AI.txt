@@ -1,0 +1,25 @@
+Create a full SaaS web application.  
+The app should allow users to enter a keyword in a search box and fetch royalty-free stock images using a free API.  
+
+🔹 Features to include:
+1. Clean and modern UI with TailwindCSS or Bootstrap.  
+2. A search input field + button.  
+3. Display images in a responsive grid layout.  
+4. Each image card should have a "Download" button that links directly to the original image.  
+5. Show a loading spinner while results are being fetched.  
+6. Add error handling for empty search or no results found.  
+7. Create a simple landing page with a headline like:  
+   "Find Free AI-Generated Stock Photos Instantly".  
+8. Add a pricing section (Free plan with limited searches, Pro plan with unlimited).  
+9. Implement basic authentication (Sign up / Log in) so it looks like a real SaaS model.  
+10. Keep the code simple and beginner-friendly so it can be explained in a 20-minute tutorial.  
+
+🔹 Tech stack:  
+- Frontend: HTML, CSS (Tailwind or Bootstrap), JavaScript.  
+- Backend: Node.js or Python (whichever is faster to generate).  
+- API:API (Free).  
+
+🔹 Flow:  
+- User signs up or logs in.  
+- On dashboard, they enter a keyword → app fetches images via Unsplash API → shows them in grid.  
+- Pro users (simulated only) get unlimited searches. 
